@@ -1,0 +1,8 @@
+# Añade aquí tus ideas. El modelo local escribe el guion usando SOLO los hechos que pongas (5 o 6, comprobados).
+# Estos guiones salen marcados como REVISAR. Se usan cuando se acaban los de guiones.txt, o con: python crear.py --mis-ideas
+## ¿Qué pasaría si comieras solo carne durante un mes? [Cuerpo]
+- La carne no tiene fibra, así que el estreñimiento sería muy probable
+- Sin fruta ni verdura tendrías muy poca vitamina C
+- La falta de vitamina C durante semanas causa escorbuto: encías que sangran y heridas que no cierran
+- El cuerpo empezaría a usar grasa como energía y tendrías mal aliento
+- Antiguos marineros sufrieron escorbuto hasta que llevaron cítricos

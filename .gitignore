@@ -1,0 +1,14 @@
+# Clave personal de la API
+datos/clave_youtube.txt
+
+# Modelos y programas (unos 7,5 GB): los descarga instalar.ps1
+modelos/
+herramientas/
+.venv/
+
+# Lo que genera el programa
+LISTOS PARA PUBLICAR/
+trabajo/
+datos/historial.json
+datos/tendencias_ultimas.json
+__pycache__/
